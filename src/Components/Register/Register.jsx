@@ -25,7 +25,7 @@ const Register = () => {
 
   }
   return (
-    <div className="py-10 flex items-center justify-center bg-gradient-to-r from-indigo-500 to-purple-600">
+    <div className="py-10 flex items-center rounded-sm justify-center bg-gradient-to-r from-indigo-500 to-purple-600">
       <form
         onSubmit={(e)=>{handleRegister(e)}}
         className="bg-white w-full max-w-sm p-6 rounded-2xl shadow-xl"

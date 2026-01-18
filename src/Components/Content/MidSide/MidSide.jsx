@@ -16,7 +16,7 @@ function MidSide() {
   },[])
   return (
     <>
-    <div className='space-y-12 px-2 h-screen overflow-x-scroll'>
+    <div className='space-y-12 px-2 md:h-screen md:overflow-x-scroll'>
       {news.map((n)=>(
         <div key={n.id}  className='px-2 space-y-6 border p-2 border-amber-200'>
 
@@ -42,8 +42,8 @@ function MidSide() {
                   <img src={n.image_url} alt="" />
         
            <p className='text-lg'>{n.details.slice(0, slice)}</p>
-                {slice == 200 ? <button className='text-blue-900 text-lg underline ' onClick={() => setSlice(n.details.length)} >read more</button> :
-                    <button className='text-blue-900 text-lg underline ' onClick={() => setSlice(200)} >read less</button>}
+                {slice == 200 ? <button className='text-blue-900 text-lg underline cursor-pointer' onClick={() => setSlice(n.details.length)} >read more</button> :
+                    <button className='text-blue-900 text-lg underline cursor-pointer' onClick={() => setSlice(200)} >read less</button>}
 
                 </div>
 

@@ -6,13 +6,13 @@ function Nav() {
   const{user,LogOut}=useContext(AuthContext)
   return (
     <>
-    <div className="navbar bg-base-100 shadow-sm flex justify-between">
+    <div className="navbar bg-base-100 shadow-sm flex flex-col md:flex-row space-y-4 md:space-y-0 justify-between">
 
   <div className='space-x-4'>
     <NavLink
   to="/"
   className={({ isActive, isPending }) =>
-    isPending ? "pending" : isActive ? "active bg-slate-300 px-4 py-3 rounded-sm" : "btn btn-outline"
+    isPending ? "pending" : isActive ? "active bg-gray-600 text-white text-center px-4 py-2 rounded-sm" : "btn btn-outline"
   }
 >
   Home
@@ -20,7 +20,7 @@ function Nav() {
     <NavLink
   to="/about"
   className={({ isActive, isPending }) =>
-    isPending ? "pending" : isActive ? "active bg-slate-300 px-4 py-3 rounded-sm" : "btn btn-outline"
+    isPending ? "pending" : isActive ? "active bg-gray-600 text-white text-center px-4 py-2 rounded-sm" : "btn btn-outline"
   }
 >
   About
@@ -28,7 +28,7 @@ function Nav() {
     <NavLink
   to="/career"
   className={({ isActive, isPending }) =>
-    isPending ? "pending" : isActive ? "active bg-slate-300 px-4 py-3 rounded-sm" : "btn btn-outline"
+    isPending ? "pending" : isActive ? "active bg-gray-600 text-white text-center px-4 py-2 rounded-sm" : "btn btn-outline"
   }
 >
   Career
@@ -37,7 +37,7 @@ function Nav() {
   </div>
   <div className="">
   
-    <div className="flex items-center gap-2">
+    <div className="flex items-center gap-2 mb-4 md:mb-0">
       <div tabIndex={0} role="button" className="btn btn-ghost btn-circle avatar">
         <div className="w-10 rounded-full">
           {user?(<img
@@ -54,7 +54,7 @@ function Nav() {
        <NavLink
   to="/login"
   className={({ isActive, isPending }) =>
-    isPending ? "pending" : isActive ? "active btn btn-warning bg-base-300 rounded-box z-1  w-30 p-2 shadow" : "btn btn-outline"
+    isPending ? "pending" : isActive ? "active btn btn-warning rounded-box z-1  w-30 p-2 shadow" : "btn btn-outline"
   }
 >
   Login

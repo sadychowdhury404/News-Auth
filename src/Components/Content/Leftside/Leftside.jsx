@@ -5,7 +5,7 @@ import Card from '../../LeftSide/Card'
 function Leftside() {
   return (
     <>
-    <div className='h-screen overflow-scroll'>
+    <div className='md:h-screen md:overflow-scroll'>
 
    <Category/>
    <Card/>

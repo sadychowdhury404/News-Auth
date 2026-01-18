@@ -15,7 +15,7 @@ function Login() {
   }
   return (
  <>
-  <div className="py-12 flex items-center justify-center bg-gradient-to-br from-indigo-500 to-purple-600">
+  <div className="py-12 rounded-sm flex items-center justify-center bg-gradient-to-br from-indigo-500 to-purple-600">
       <form onSubmit={(e)=>{loginBtnHandle(e)}}
         
         className="bg-white w-full max-w-sm p-6 rounded-2xl shadow-xl"
