@@ -10,7 +10,7 @@ function MidSide() {
 
   // console.log(news)
   useEffect(()=>{
-    fetch("/public/News/News.json")
+    fetch("/News.json")
     .then(res=>res.json())
     .then(data=>setNews(data))
   },[])
